@@ -1,12 +1,19 @@
+<!-- markdownlint-disable MD033 MD041 -->
+<p align="center">
+  <img alt="Live Wallpaper App Icon" src="https://raw.githubusercontent.com/shenmareparas/live-wallpaper/master/Resources/App%20Icon.png" width="128"/>
+</p>
+
+<!-- markdownlint-disable MD033 MD041 -->
+<p align="center">
+  <a href="https://apple.com/macos"><img src="https://img.shields.io/badge/macOS-14.0%2B-000000?logo=apple&logoColor=white" alt="macOS 14.0+"/></a>
+  <a href="https://swift.org"><img src="https://img.shields.io/badge/Swift-6.0%2B-FA7343?logo=swift&logoColor=white" alt="Swift 6.0+"/></a>
+  <a href="https://github.com/shenmareparas/live-wallpaper/raw/master/Live%20Wallpaper.dmg"><img src="https://img.shields.io/badge/Download-DMG-007AFF?logo=apple&logoColor=white" alt="Download DMG"/></a>
+</p>
+<!-- markdownlint-enable MD033 MD041 -->
+
 # Live Wallpaper
 
-[![Live Wallpaper App Icon](https://raw.githubusercontent.com/shenmareparas/live-wallpaper/master/Resources/App%20Icon.png)](https://github.com/shenmareparas/live-wallpaper)
-
 A lightweight, native macOS menu bar app for playing hardware-accelerated video wallpapers on your desktop and lock screen.
-
-[![macOS 14.0+](https://img.shields.io/badge/macOS-14.0%2B-000000?logo=apple&logoColor=white)](https://apple.com/macos)
-[![Swift 6.0+](https://img.shields.io/badge/Swift-6.0%2B-FA7343?logo=swift&logoColor=white)](https://swift.org)
-[![Download DMG](https://img.shields.io/badge/Download-DMG-007AFF?logo=apple&logoColor=white)](https://github.com/shenmareparas/live-wallpaper/raw/master/Live%20Wallpaper.dmg)
 
 ---
 
